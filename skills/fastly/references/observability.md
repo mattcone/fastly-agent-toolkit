@@ -1,6 +1,6 @@
 # Fastly Observability
 
-Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/reference/api/observability
+Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/reference/api/observability/
 
 ## Key Concepts
 
@@ -128,14 +128,14 @@ curl -s -H "Fastly-Key: $FASTLY_API_TOKEN" \
 
 URLs below serve Markdown (use the `Accept: text/markdown` header). Pages contain lists of available metrics and stats respectively.
 
-| Source                             | URL                                                                                  |
-| ---------------------------------- | ------------------------------------------------------------------------------------ |
-| Historical stats API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/historical-stats`  |
-| Real-time stats API reference      | `https://www.fastly.com/documentation/reference/api/metrics-stats/realtime`          |
-| Domain Inspector API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/domain-inspector`  |
-| Origin Inspector API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/origin-inspector`  |
-| Observability guides               | `https://www.fastly.com/documentation/guides/observability`                          |
-| Alert configuration and management | `https://www.fastly.com/documentation/guides/observability/alerts`                   |
-| Observability dashboards setup     | `https://www.fastly.com/documentation/guides/observability/observability-dashboards` |
+| Source                             | URL                                                                                   |
+| ---------------------------------- | ------------------------------------------------------------------------------------- |
+| Historical stats API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/historical-stats/`  |
+| Real-time stats API reference      | `https://www.fastly.com/documentation/reference/api/metrics-stats/realtime/`          |
+| Domain Inspector API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/domain-inspector/`  |
+| Origin Inspector API reference     | `https://www.fastly.com/documentation/reference/api/metrics-stats/origin-inspector/`  |
+| Observability guides               | `https://www.fastly.com/documentation/guides/observability/`                          |
+| Alert configuration and management | `https://www.fastly.com/documentation/guides/observability/alerts/`                   |
+| Observability dashboards setup     | `https://www.fastly.com/documentation/guides/observability/observability-dashboards/` |
 
 For general Fastly platform guidance, documentation source index, and other specialized skills, see the `fastly` skill.

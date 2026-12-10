@@ -1,6 +1,6 @@
 # Fastly Account Management
 
-Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/reference/api/account
+Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/reference/api/account/
 
 ## Key Concepts
 
@@ -214,15 +214,15 @@ Monthly usage requires `start_month` and `end_month` params (format `YYYY-MM`). 
 
 URLs below serve Markdown (use the `Accept: text/markdown` header).
 
-| Source                            | URL                                                                                                     |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Account API reference             | `https://www.fastly.com/documentation/reference/api/account`                                            |
-| Tokens API reference              | `https://www.fastly.com/documentation/reference/api/account/tokens`                                     |
-| Automation tokens reference       | `https://www.fastly.com/documentation/reference/api/auth-tokens/automation`                             |
-| IAM guide                         | `https://www.fastly.com/documentation/guides/account/iam`                                               |
-| User management guide             | `https://www.fastly.com/documentation/guides/account/user-access-and-control`                           |
-| Invoices API reference            | `https://www.fastly.com/documentation/reference/api/account/invoices`                                   |
-| Billing, plans, invoices guide    | `https://www.fastly.com/documentation/guides/account-info/billing`                                      |
-| API token creation and management | `https://www.fastly.com/documentation/guides/account-info/user-and-account-management/using-api-tokens` |
+| Source                            | URL                                                                                                                                         |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Account API reference             | `https://www.fastly.com/documentation/reference/api/account/`                                                                               |
+| Tokens API reference              | `https://www.fastly.com/documentation/reference/api/auth-tokens/user/`                                                                      |
+| Automation tokens reference       | `https://www.fastly.com/documentation/reference/api/auth-tokens/automation/`                                                                |
+| IAM guide                         | `https://www.fastly.com/documentation/guides/organizations-and-accounts/account-members-and-permissions/about-user-roles-and-permissions/`  |
+| User management guide             | `https://www.fastly.com/documentation/guides/organizations-and-accounts/account-members-and-permissions/`                                   |
+| Invoices API reference            | `https://www.fastly.com/documentation/reference/api/account/invoices/`                                                                      |
+| Billing, plans, invoices guide    | `https://www.fastly.com/documentation/guides/organizations-and-accounts/billing/`                                                           |
+| API token creation and management | `https://www.fastly.com/documentation/guides/organizations-and-accounts/account-members-and-permissions/managing-account-level-api-tokens/` |
 
 For general Fastly platform guidance, documentation source index, and other specialized skills, see the `fastly` skill.

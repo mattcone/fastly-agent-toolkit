@@ -1,6 +1,6 @@
 # Fastly Client-Side Protection
 
-Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/guides/security/client-side-protection
+Base: `https://api.fastly.com` | Auth: `Fastly-Key: $FASTLY_API_TOKEN` | Docs: https://www.fastly.com/documentation/guides/security/client-side-protection/
 
 ## Key Concepts
 
@@ -73,11 +73,11 @@ Headers show security headers currently observed on the page. Events track heade
 
 URLs below serve Markdown (use the `Accept: text/markdown` header).
 
-| Source                      | URL                                                                                                             |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Setup and configuration     | `https://www.fastly.com/documentation/guides/security/client-side-protection/setting-up-client-side-protection` |
-| Script inventory monitoring | `https://www.fastly.com/documentation/guides/security/client-side-protection/monitoring-your-inventory`         |
-| Policy management           | `https://www.fastly.com/documentation/guides/security/client-side-protection/managing-your-policy`              |
-| API reference               | `https://www.fastly.com/documentation/reference/api/security/client-side-protection`                            |
+| Source                      | URL                                                                                                        |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Setup and configuration     | `https://www.fastly.com/documentation/guides/security/client-side-protection/managing-websites-and-pages/` |
+| Script inventory monitoring | `https://www.fastly.com/documentation/guides/security/client-side-protection/monitoring-your-inventory/`   |
+| Policy management           | `https://www.fastly.com/documentation/guides/security/client-side-protection/managing-your-policy/`        |
+| API reference               | `https://www.fastly.com/documentation/reference/api/client-side-protection/`                               |
 
 For general Fastly platform guidance, documentation source index, and other specialized skills, see the `fastly` skill.
